@@ -137,9 +137,11 @@ button{font-family:inherit;}
   text-transform:uppercase;
   letter-spacing:-0.01em;
   text-decoration:none;
-  display:flex; align-items:baseline; gap:2px;
+  display:flex; align-items:center; gap:4px;
 }
 .wordmark .dot{ color:var(--magenta); }
+.wordmark-img{ display:block; height:24px; width:auto; }
+.mnav-top .wordmark-img{ height:34px; }
 .topnav{ display:none; align-items:center; gap:34px; }
 .topnav a{
   text-decoration:none;
@@ -619,7 +621,8 @@ footer{ background:var(--ink); color:#9C9690; padding-block:44px; }
   display:flex; flex-wrap:wrap; justify-content:space-between; gap:28px;
   padding-bottom:32px; border-bottom:1px solid rgba(255,255,255,0.14);
 }
-.footer-word{ color:var(--paper); font-family:var(--display); font-weight:900; font-size:1.3rem; text-transform:uppercase; }
+.footer-word{ display:flex; align-items:center; gap:4px; color:var(--paper); font-family:var(--display); font-weight:900; font-size:1.3rem; text-transform:uppercase; }
+.footer-word-img{ display:block; height:22px; width:auto; }
 .footer-cols{ display:flex; flex-wrap:wrap; gap:44px; }
 .footer-col h5{ color:var(--paper); font-size:0.78rem; text-transform:uppercase; letter-spacing:0.05em; margin-bottom:12px; }
 .footer-col a, .footer-col span{ display:block; font-size:0.88rem; margin-bottom:8px; text-decoration:none; color:#B8B2AA; }
@@ -690,7 +693,7 @@ footer{ background:var(--ink); color:#9C9690; padding-block:44px; }
 
 <header class="topbar">
   <div class="wrap topbar-row">
-    <a href="#topo" class="wordmark">SLIDES BY BARROS<span class="dot">.</span></a>
+    <a href="#topo" class="wordmark"><img src="__LOGO_BLACK_B64__" alt="Slides by Barros" class="wordmark-img"><span class="dot">.</span></a>
     <nav class="topnav" aria-label="Navegação principal">
       <a href="#servicos">Serviços</a>
       <a href="#trabalho">Trabalho</a>
@@ -711,7 +714,7 @@ footer{ background:var(--ink); color:#9C9690; padding-block:44px; }
 
 <nav class="mnav" id="mnav" aria-label="Menu móvel">
   <div class="mnav-top">
-    <span class="wordmark" style="color:var(--paper)">SLIDES BY BARROS<span class="dot">.</span></span>
+    <span class="wordmark" style="color:var(--paper)"><img src="__LOGO_WHITE_B64__" alt="Slides by Barros" class="wordmark-img"><span class="dot">.</span></span>
     <button class="mnav-close" id="menuClose" aria-label="Fechar menu">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg>
     </button>
@@ -1010,7 +1013,7 @@ footer{ background:var(--ink); color:#9C9690; padding-block:44px; }
 <footer>
   <div class="wrap">
     <div class="footer-top">
-      <span class="footer-word">SLIDES BY BARROS<span class="dot" style="color:var(--magenta);">.</span></span>
+      <span class="footer-word"><img src="__LOGO_WHITE_B64__" alt="Slides by Barros" class="footer-word-img"><span class="dot" style="color:var(--magenta);">.</span></span>
       <div class="footer-cols">
         <div class="footer-col">
           <h5>Estúdio</h5>
